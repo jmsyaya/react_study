@@ -6,12 +6,7 @@ const Tanstack05 = () => {
 
   const navigate = useNavigate()
 
-  const join = async () => {
-    const member = {
-      memberEmail: "test456@gmail.com", 
-      memberPassword: "test123!@#", 
-      memberName: "장보고"
-    }
+  const join = async (member) => {
 
     const response = await fetch("http://localhost:4000/members", {
       method: "POST",
@@ -40,8 +35,13 @@ const Tanstack05 = () => {
   return (
     <div>
       <button onClick={() => {
-        joinMutation.mutate()
-      }}>회원가입</button>
+      const member = {
+        memberEmail: "test456@gmail.com", 
+        memberPassword: "test123!@#", 
+        memberName: "정명식"
+        }
+        joinMutation.mutate(member)
+        }}>회원가입</button>
     </div>
   );
 };

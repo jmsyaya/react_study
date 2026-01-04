@@ -14,6 +14,11 @@ import Tanstack01 from "../pages/tanstack/Tanstack01";
 import Tanstack02 from "../pages/tanstack/Tanstack02";
 import Tanstack03 from "../pages/tanstack/Tanstack03";
 import Tanstack04 from "../pages/tanstack/Tanstack04";
+import Tanstack05 from "../pages/tanstack/Tanstack05";
+import Zustand01 from "../zustand/Zustand01";
+import Zustand02 from "../zustand/Zustand02";
+import ZustandLayout from "../zustand/ZustandLayout";
+import Zustand03 from "../zustand/Zustand03";
 
 const router = createBrowserRouter([
   {
@@ -73,6 +78,28 @@ const router = createBrowserRouter([
   {
     path: "/tanstack04",
     element: <Tanstack04 />
+  },
+  {
+    path: "/tanstack05",
+    element: <Tanstack05 />
+  },
+  {
+    path: "/zustand",
+    element: <ZustandLayout />,
+    children: [
+      {
+        path: "01",
+        element: <Zustand01 />
+      },
+      {
+        path: "02",
+        element: <Zustand02 />
+      },
+    ]
+  },
+  {
+    path: "/zustand/03",
+    element: <Zustand03 />
   },
   {
     path: "*",
